@@ -53,13 +53,15 @@ public class ProcessService {
         return ProcessHandle.of(pid).map(ProcessHandle::destroy).orElse(false);
     }
 
+    private static final boolean IS_LINUX = System.getProperty("os.name", "").equalsIgnoreCase("Linux");
+
     private static ProcessInfo toInfo(ProcessHandle handle) {
         try {
             ProcessHandle.Info info = handle.info();
             String command = info.command()
                     .or(() -> info.commandLine().map(ProcessService::firstToken))
                     .map(ProcessService::shortName)
-                    .or(() -> readProcComm(handle.pid()))
+                    .or(() -> IS_LINUX ? readProcComm(handle.pid()) : Optional.empty())
                     .orElse("-");
             String user = info.user().orElse("-");
             String startTime = info.startInstant().map(TIME_FORMAT::format).orElse("-");

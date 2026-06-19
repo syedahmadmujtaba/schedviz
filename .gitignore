@@ -1,0 +1,42 @@
+### Maven ###
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.log
+.mvn/wrapper/maven-wrapper.jar
+
+### IDE - IntelliJ ###
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+### IDE - VS Code ###
+.vscode/
+*.code-workspace
+
+### IDE - Eclipse ###
+.settings/
+.project
+.classpath
+bin/
+*.launch
+
+### OS ###
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~

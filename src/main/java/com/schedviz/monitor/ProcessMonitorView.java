@@ -124,7 +124,7 @@ public class ProcessMonitorView {
         String label = nameField.getText().isBlank() ? "test-process" : nameField.getText().trim();
         try {
             String javaBin = System.getProperty("java.home") + File.separator + "bin" + File.separator
-                    + (System.getProperty("os.name", "").toLowerCase().contains("win") ? "java.exe" : "java");
+                    + (System.getProperty("os.name", "").toLowerCase().contains("win") ? "javaw.exe" : "java");
             java.lang.Process process = new ProcessBuilder(
                     javaBin, "-cp", System.getProperty("java.class.path"), SleepWorker.class.getName())
                     .start();

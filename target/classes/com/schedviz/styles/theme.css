@@ -1,0 +1,101 @@
+.root {
+    -fx-background-color: #E4E4E0;
+    -fx-text-fill: #2B2D31;
+    -fx-font-family: "Segoe UI", "Helvetica Neue", sans-serif;
+    -fx-accent: #5C7CFA;
+}
+
+.tab-pane .tab-header-area .tab-header-background {
+    -fx-background-color: #D8D8D3;
+}
+
+.tab {
+    -fx-background-color: #D8D8D3;
+    -fx-background-radius: 0;
+    -fx-padding: 8 16 8 16;
+}
+
+.tab:selected {
+    -fx-background-color: #E4E4E0;
+    -fx-border-color: #5C7CFA transparent transparent transparent;
+    -fx-border-width: 2 0 0 0;
+}
+
+.tab-label {
+    -fx-text-fill: #2B2D31;
+}
+
+.label {
+    -fx-text-fill: #2B2D31;
+}
+
+.button {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #B8B8B2;
+    -fx-border-width: 1;
+    -fx-background-radius: 2;
+    -fx-border-radius: 2;
+    -fx-text-fill: #2B2D31;
+    -fx-padding: 6 14 6 14;
+}
+
+.button:hover {
+    -fx-border-color: #5C7CFA;
+}
+
+.button:default {
+    -fx-background-color: #5C7CFA;
+    -fx-text-fill: #FFFFFF;
+    -fx-border-color: #5C7CFA;
+}
+
+.text-field, .combo-box {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #B8B8B2;
+    -fx-border-width: 1;
+    -fx-background-radius: 2;
+    -fx-border-radius: 2;
+}
+
+.table-view {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #B8B8B2;
+    -fx-border-width: 1;
+    -fx-font-family: "JetBrains Mono", "Consolas", "Courier New", monospace;
+}
+
+.scroll-pane, .scroll-pane > .viewport {
+    -fx-background-color: #E4E4E0;
+}
+
+.scroll-pane {
+    -fx-border-color: #B8B8B2;
+    -fx-border-width: 1;
+    -fx-background-insets: 0;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #D8D8D3;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: #2B2D31;
+    -fx-font-weight: bold;
+}
+
+.table-row-cell {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: transparent transparent #ECECE8 transparent;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: #F7F7F5;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #DCE4FF;
+}
+
+.monospace {
+    -fx-font-family: "JetBrains Mono", "Consolas", "Courier New", monospace;
+}

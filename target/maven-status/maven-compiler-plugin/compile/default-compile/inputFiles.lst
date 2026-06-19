@@ -1,0 +1,14 @@
+/home/richard/ahmadmujtaba/OS/src/main/java/com/schedviz/simulator/algorithms/SJF.java
+/home/richard/ahmadmujtaba/OS/src/main/java/com/schedviz/simulator/GanttBlock.java
+/home/richard/ahmadmujtaba/OS/src/main/java/com/schedviz/simulator/algorithms/PriorityScheduler.java
+/home/richard/ahmadmujtaba/OS/src/main/java/com/schedviz/simulator/Process.java
+/home/richard/ahmadmujtaba/OS/src/main/java/com/schedviz/simulator/algorithms/FCFS.java
+/home/richard/ahmadmujtaba/OS/src/main/java/com/schedviz/MainLayout.java
+/home/richard/ahmadmujtaba/OS/src/main/java/com/schedviz/simulator/algorithms/Scheduler.java
+/home/richard/ahmadmujtaba/OS/src/main/java/com/schedviz/simulator/algorithms/RoundRobin.java
+/home/richard/ahmadmujtaba/OS/src/main/java/com/schedviz/simulator/SimulatorView.java
+/home/richard/ahmadmujtaba/OS/src/main/java/com/schedviz/monitor/SleepWorker.java
+/home/richard/ahmadmujtaba/OS/src/main/java/com/schedviz/Main.java
+/home/richard/ahmadmujtaba/OS/src/main/java/com/schedviz/monitor/ProcessMonitorView.java
+/home/richard/ahmadmujtaba/OS/src/main/java/com/schedviz/monitor/ProcessService.java
+/home/richard/ahmadmujtaba/OS/src/main/java/com/schedviz/monitor/ProcessInfo.java
